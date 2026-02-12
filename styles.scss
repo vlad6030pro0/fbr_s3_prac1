@@ -1,0 +1,35 @@
+$primary: #008cff;
+$second_color: wheat;
+
+@mixin card($color){
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-width: auto;
+    max-width: 300px;
+    padding-bottom: 10px;
+    background-color: $color;
+    border: solid rgb(192, 169, 255) 5px;
+    border-radius: 5px;
+}
+
+.product-card{
+    @include card($primary);
+}
+
+.product-title{
+    font-size: 20px;
+    color: rgb(230, 234, 253);
+    margin-bottom: 2px;
+    font-size: large;
+    width: 140px;
+}
+
+.product-desc{
+    margin: 5px 2px 20px;
+    align-self: flex-start;
+    font-size: medium;
+    border: solid black 1px;
+    background-color: $second_color;
+}
